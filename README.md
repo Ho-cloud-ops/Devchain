@@ -64,7 +64,8 @@ python -m unittest -v
 `blockchain.json` (blocs), `pending.json` (file d'attente), `registry.json` (clés publiques des développeurs),
 `wallets.json` (clés privées des développeurs), `validators.json` (clés des validateurs).
 
-## Limites (à citer dans le mémoire)
+## Limites 
+
 - Simulation mono-processus : pas de réseau, pas de latence, pas de partitions.
 - Les clés privées (développeurs et validateurs) sont stockées dans des fichiers locaux pour la démo ;
   en vrai, chaque participant garde sa clé chez lui.
