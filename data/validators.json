@@ -1,0 +1,22 @@
+{
+  "validator-1": {
+    "private_key": "596e6655ae7aff7e8ccf0e48059845c6f3d57c7f4bdf218d878c1496b07326c5",
+    "public_key": "ff5f9283c4abcd084c1e91f50ae3fc06aacc1ffd0b662212dcdf31774c405225",
+    "address": "0xfd21fe28fd6cd6557cc4709bb5c79a2e1b38f850"
+  },
+  "validator-2": {
+    "private_key": "9fa11f0340d577cf9cd0d36240a30c6c86ca1851a836a9e1e7c86dd95865e4d1",
+    "public_key": "3ed906f46f8b29d3664a1e31c33086678ba0c0768a59b41cfaa93536078ae1a2",
+    "address": "0x2db7fc6a685f399079df41198c3e68a3563170c0"
+  },
+  "validator-3": {
+    "private_key": "6a958fc0328e4d4726599d630fb3e8640a4cccb4fc6174b8631f9b70a62618f2",
+    "public_key": "6efd63cd466527c939e9ae22736a373d97c64b30d48414074e2a44ba1af2aa40",
+    "address": "0xd496d4c8c9060071ba86163fe99af1ecf8ac792e"
+  },
+  "validator-4": {
+    "private_key": "1b39a95592202e99842f7ef31ce70e3804aa035345a93c52004795e76a18a862",
+    "public_key": "948066c0a60613b63858f3aef21bd2d31c0b86815cb1c3899ed804c5196d2537",
+    "address": "0x23286928f68aa267cb26373dfa5cf739f7e3fe35"
+  }
+}
